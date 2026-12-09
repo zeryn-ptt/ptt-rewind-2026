@@ -1,11 +1,78 @@
 {
- "madrugador": "Juan",
- "trasnochador": "Juan",
- "links": "Santiago",
- "jaja": "Jonathan",
- "preguntas": "Juan",
- "lector": "Abdenago",
- "emoji": "Melissa",
- "constancia": "Juan",
- "alertador": "Zeryn 🤖"
+ "links": {
+  "name": "Santiago Bernal",
+  "first": "Santiago"
+ },
+ "sticker": {
+  "name": "Juan Alejandro (Barto)",
+  "first": "Juan"
+ },
+ "jaja": {
+  "name": "Jonathan Palacios",
+  "first": "Jonathan"
+ },
+ "made_laugh": {
+  "name": "Juan Alejandro (Barto)",
+  "first": "Juan"
+ },
+ "q": {
+  "name": "Andrés",
+  "first": "Andrés"
+ },
+ "q_ia": {
+  "name": "Henry Bravo",
+  "first": "Henry"
+ },
+ "sec": {
+  "name": "Henry Bravo",
+  "first": "Henry"
+ },
+ "claude": {
+  "name": "Andrés",
+  "first": "Andrés"
+ },
+ "cursor": {
+  "name": "Steven Pineda",
+  "first": "Steven"
+ },
+ "weekend": {
+  "name": "Jonathan Palacios",
+  "first": "Jonathan"
+ },
+ "early": {
+  "name": "Juan Agudelo",
+  "first": "Juan"
+ },
+ "late": {
+  "name": "Andres Cardona",
+  "first": "Andres"
+ },
+ "days": {
+  "name": "Abdenago",
+  "first": "Abdenago"
+ },
+ "proposed": {
+  "name": "Abdenago",
+  "first": "Abdenago"
+ },
+ "books": {
+  "name": "Alejandro Suarez",
+  "first": "Alejandro"
+ },
+ "newcomer": {
+  "name": "Brian",
+  "first": "Brian"
+ },
+ "zeryn": {
+  "name": "Andres Cardona",
+  "first": "Andres"
+ },
+ "comeback": {
+  "name": "José Felipe",
+  "first": "José"
+ },
+ "alertador": {
+  "name": "Zeryn 🤖",
+  "first": "Zeryn"
+ }
 }

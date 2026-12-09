@@ -768,7 +768,87 @@
  },
  "awards": [
   {
-   "key": "madrugador",
+   "key": "links",
+   "icon": "🔗",
+   "title": "Rey de los links",
+   "desc": "más enlaces compartidos",
+   "value": 200,
+   "unit": "links"
+  },
+  {
+   "key": "sticker",
+   "icon": "🩹",
+   "title": "Sticker Master",
+   "desc": "más stickers enviados",
+   "value": 54,
+   "unit": "stickers"
+  },
+  {
+   "key": "jaja",
+   "icon": "😂",
+   "title": "Premio Jajajá",
+   "desc": "más mensajes con risas",
+   "value": 82,
+   "unit": "risas"
+  },
+  {
+   "key": "made_laugh",
+   "icon": "🤣",
+   "title": "El que más hizo reír",
+   "desc": "mensajes con risa de otros en los 30 min siguientes",
+   "value": 112,
+   "unit": "risas provocadas"
+  },
+  {
+   "key": "q",
+   "icon": "🤔",
+   "title": "El más curioso",
+   "desc": "más preguntas hechas",
+   "value": 60,
+   "unit": "preguntas"
+  },
+  {
+   "key": "q_ia",
+   "icon": "🧠",
+   "title": "El preguntón de IA",
+   "desc": "más preguntas sobre IA",
+   "value": 17,
+   "unit": "preguntas de IA"
+  },
+  {
+   "key": "sec",
+   "icon": "🛡️",
+   "title": "Experto en seguridad",
+   "desc": "más mensajes sobre seguridad y vulnerabilidades",
+   "value": 7,
+   "unit": "mensajes de seguridad"
+  },
+  {
+   "key": "claude",
+   "icon": "🧡",
+   "title": "Fan #1 de Claude",
+   "desc": "más mensajes que nombran a Claude",
+   "value": 22,
+   "unit": "menciones"
+  },
+  {
+   "key": "cursor",
+   "icon": "🖱️",
+   "title": "Fan #1 de Cursor",
+   "desc": "más mensajes que nombran a Cursor",
+   "value": 15,
+   "unit": "menciones"
+  },
+  {
+   "key": "weekend",
+   "icon": "🏖️",
+   "title": "El del fin de semana",
+   "desc": "más mensajes en sábado y domingo",
+   "value": 75,
+   "unit": "mensajes de fin de semana"
+  },
+  {
+   "key": "early",
    "icon": "🌅",
    "title": "El más madrugador",
    "desc": "más mensajes entre 4 y 7 a. m.",
@@ -776,60 +856,60 @@
    "unit": "mensajes al amanecer"
   },
   {
-   "key": "trasnochador",
+   "key": "late",
    "icon": "🦉",
    "title": "El trasnochador oficial",
    "desc": "más mensajes entre medianoche y 4 a. m.",
-   "value": 18,
+   "value": 7,
    "unit": "mensajes de madrugada"
   },
   {
-   "key": "links",
-   "icon": "🔗",
-   "title": "Rey de los links",
-   "desc": "más enlaces compartidos",
-   "value": 199,
-   "unit": "links"
-  },
-  {
-   "key": "jaja",
-   "icon": "😂",
-   "title": "Premio Jajajá",
-   "desc": "más mensajes con risas",
-   "value": 78,
-   "unit": "risas"
-  },
-  {
-   "key": "preguntas",
-   "icon": "🤔",
-   "title": "El más curioso",
-   "desc": "más preguntas hechas",
-   "value": 96,
-   "unit": "preguntas"
-  },
-  {
-   "key": "lector",
-   "icon": "📖",
-   "title": "Alma de la Biblioteca",
-   "desc": "más mensajes sobre lecturas",
-   "value": 43,
-   "unit": "mensajes lectores"
-  },
-  {
-   "key": "emoji",
-   "icon": "🎨",
-   "title": "Artista del emoji",
-   "desc": "más emojis usados",
-   "value": 170,
-   "unit": "emojis"
-  },
-  {
-   "key": "constancia",
+   "key": "days",
    "icon": "📅",
    "title": "Premio Siempre Presente",
    "desc": "más días distintos escribiendo",
-   "value": 182,
+   "value": 147,
    "unit": "días activos"
+  },
+  {
+   "key": "proposed",
+   "icon": "📚",
+   "title": "El que más propuso relatos",
+   "desc": "más relatos o películas propuestos en la Biblioteca",
+   "value": 31,
+   "unit": "propuestas"
+  },
+  {
+   "key": "books",
+   "icon": "📖",
+   "title": "Lector incansable",
+   "desc": "más mensajes sobre lecturas en la Biblioteca",
+   "value": 24,
+   "unit": "mensajes lectores"
+  },
+  {
+   "key": "newcomer",
+   "icon": "🐣",
+   "title": "Debutante del año",
+   "desc": "más activo entre quienes llegaron desde abril",
+   "value": 364,
+   "unit": "mensajes desde su llegada"
+  },
+  {
+   "key": "zeryn",
+   "icon": "🤖",
+   "title": "Mejor amigo de Zeryn",
+   "desc": "más mensajes que mencionan o le hablan a Zeryn",
+   "value": 24,
+   "unit": "menciones a Zeryn"
+  },
+  {
+   "key": "comeback",
+   "icon": "🔄",
+   "title": "El que reapareció",
+   "desc": "volvió con todo tras meses sin escribir",
+   "value": 157,
+   "unit": "días sin aparecer antes de volver"
   },
   {
    "key": "alertador",
@@ -839,5 +919,208 @@
    "value": 12,
    "unit": "alertas 🚨"
   }
+ ],
+ "library_extra": {
+  "featured": {
+   "title": "El hombre bicentenario",
+   "author": "Isaac Asimov",
+   "why": "Fue la actividad más grande del club: una semana para ver y comentar la película (13 de marzo) y otra para leer el cuento y compararlo con su adaptación (20 de marzo). Es el relato más mencionado del año y hasta meses después seguían citándolo."
+  },
+  "author_of_year": {
+   "name": "Isaac Asimov",
+   "stories": 27,
+   "of": 30,
+   "mentions": 83,
+   "others": [
+    "Fredric Brown",
+    "Jack Williamson",
+    "Arthur C. Clarke"
+   ]
+  },
+  "top": [
+   [
+    "El hombre bicentenario",
+    "Isaac Asimov",
+    "Un robot que, siglo a siglo, lucha por ser reconocido como humano."
+   ],
+   [
+    "Sufragio universal",
+    "Isaac Asimov",
+    "La supercomputadora Multivac “elige” por todo un país. ¿Y la democracia qué?"
+   ],
+   [
+    "Razón",
+    "Isaac Asimov",
+    "El robot Cutie decide que su creador es… él mismo. 15 páginas: el relato más largo del club."
+   ],
+   [
+    "Primera ley",
+    "Isaac Asimov",
+    "Un robot traductor con debilidad por el licor pone a prueba las Tres Leyes."
+   ],
+   [
+    "Satisfacción garantizada",
+    "Isaac Asimov",
+    "Una ama de casa recibe un robot doméstico “perfecto”, con giro incluido."
+   ],
+   [
+    "Lenny",
+    "Isaac Asimov",
+    "Un robot que actúa como niño y aprende las leyes antes de obedecerlas."
+   ],
+   [
+    "La última pregunta",
+    "Isaac Asimov",
+    "¿Se puede revertir la entropía? El cuento favorito del propio Asimov y el regreso de septiembre."
+   ]
+  ],
+  "moments": [
+   [
+    "30 ene",
+    "📚",
+    "Arrancamos con “¿Qué es el hombre?” de Asimov, propuesto para el fin de semana."
+   ],
+   [
+    "feb",
+    "🤖",
+    "Llegamos a pedirle a la IA de WhatsApp su opinión “larga y tendida” de cada cuento: crítica literaria con silicio."
+   ],
+   [
+    "11–20 mar",
+    "🎬",
+    "Doble función: película y cuento de El hombre bicentenario, con dos viernes de conversación."
+   ],
+   [
+    "21 mar",
+    "🗳️",
+    "Encuesta de películas: Blade Runner gana con 8 votos."
+   ],
+   [
+    "abril",
+    "✍️",
+    "Alguien empieza a escribir reseñas de los cuentos y de la obra de Asimov en el blog."
+   ],
+   [
+    "24 jun",
+    "💊",
+    "Encuesta: Matrix gana con 5 votos y se ve para conversarla el 30 de junio."
+   ],
+   [
+    "11 sep",
+    "🔁",
+    "“¿Revivimos las lecturas?”: 19 votos a favor entre activos y “cuando pueda”."
+   ],
+   [
+    "29 sep",
+    "❓",
+    "Volvemos con “La última pregunta”."
+   ],
+   [
+    "24 nov",
+    "🕯️",
+    "Cierre con Arthur C. Clarke y “Los nueve mil millones de nombres de Dios”."
+   ]
+  ]
+ },
+ "news": [
+  {
+   "month": "feb – abr",
+   "icon": "🦞",
+   "title": "La fiebre OpenClaw (y los Moltys)",
+   "sum": "El agente open source de la langosta: asistentes en raspberries, bots que hablan entre bots y los cambios de nombre. Terminó en meetup y hackatón.",
+   "n": 132
+  },
+  {
+   "month": "febrero",
+   "icon": "⚔️",
+   "title": "Duelo de modelos: Opus 4.6 vs. GPT-5.3-Codex",
+   "sum": "Anthropic sacó Claude Opus 4.6 y OpenAI respondió con GPT-5.3-Codex, que según su documentación ayudó a crearse a sí mismo."
+  },
+  {
+   "month": "mar – jun",
+   "icon": "📦",
+   "title": "Ataques a la cadena de suministro (npm)",
+   "sum": "Paquetes maliciosos y PRs tramposos: se habló de migrar a pnpm y de no ejecutar scripts de instalación a ciegas."
+  },
+  {
+   "month": "abril",
+   "icon": "🕵️",
+   "title": "Claude Mythos, “demasiado peligroso para lanzarlo”",
+   "sum": "El modelo de Anthropic que encontró fallas de seguridad que antes tomaban semanas. Hubo debate: ¿revolución o humo?"
+  },
+  {
+   "month": "10 ago",
+   "icon": "🌎",
+   "title": "El sismo y la reconstrucción de Pereira",
+   "sum": "La noticia que nos tocó de cerca: solidaridad, conectividad (Starlink) y el Pereira Tech Day pospuesto."
+  },
+  {
+   "month": "septiembre",
+   "icon": "🧠",
+   "title": "¿Ya llegó la AGI?",
+   "sum": "Un debate de varios días sobre qué contaría como inteligencia artificial general y si debería darnos miedo."
+  },
+  {
+   "month": "octubre",
+   "icon": "🤖",
+   "title": "Grok Bot, Herdr y los agentes en paralelo",
+   "sum": "Cómo orquestar varios agentes a la vez, controlarlos desde el celular y montar bots propios. Octubre fue el mes más activo."
+  },
+  {
+   "month": "noviembre",
+   "icon": "🚨",
+   "title": "La ola de alertas de seguridad",
+   "sum": "Linux, N-central, Check Point, NGINX, VMware, Java, Drupal: casi cada semana una alerta crítica en el grupo de IA."
+  }
+ ],
+ "phrases": [
+  [
+   "Claude code es el Excel para desarrolladores",
+   "enero"
+  ],
+  [
+   "No conocía ed, me metí y casi no me salgo",
+   "enero"
+  ],
+  [
+   "Soy un buen samaritano con ganas de hacer más y trabajar menos",
+   "abril"
+  ],
+  [
+   "Un trabajo para Claude!!",
+   "febrero"
+  ],
+  [
+   "El error estuvo entre el pc y la silla",
+   "mayo"
+  ],
+  [
+   "Tokens en el parque del café",
+   "junio"
+  ],
+  [
+   "Yo desde ayer programo a mano como los cavernícolas",
+   "septiembre"
+  ],
+  [
+   "XD es que los LLM son los nuevos Frameworks de JS",
+   "abril"
+  ],
+  [
+   "A quemar tokens fuera de horario laboral",
+   "marzo"
+  ],
+  [
+   "O sea que ya máquinas del tiempo para qué si tenemos agentes",
+   "noviembre"
+  ],
+  [
+   "Por estas cosas pago internet",
+   "noviembre"
+  ],
+  [
+   "Por fin algo de sensatez en esta discusión",
+   "noviembre"
+  ]
  ]
 }
