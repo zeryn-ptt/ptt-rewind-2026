@@ -1,0 +1,843 @@
+{
+ "generated": "2026-12-08",
+ "range": "1 ene – 8 dic 2026",
+ "groups": [
+  {
+   "key": "comunidad",
+   "name": "Pereira Tech Talks · comunidad",
+   "emoji": "💬",
+   "messages": 8898,
+   "links": 1216,
+   "active": 205
+  },
+  {
+   "key": "ia",
+   "name": "IA, Actualidad y Seguridad",
+   "emoji": "🤖",
+   "messages": 3406,
+   "links": 709,
+   "active": 85
+  },
+  {
+   "key": "biblioteca",
+   "name": "Biblioteca del Mañana",
+   "emoji": "📚",
+   "messages": 1091,
+   "links": 122,
+   "active": 45
+  }
+ ],
+ "total": {
+  "messages": 13395,
+  "links": 2047,
+  "active": 226,
+  "joins": 539,
+  "laughs": 869,
+  "questions": 1593,
+  "emoji": 2219,
+  "stickers": 343,
+  "images": 1738,
+  "active_days": 324,
+  "days": 342
+ },
+ "rhythm": {
+  "months": [
+   490,
+   1235,
+   1186,
+   1499,
+   1161,
+   799,
+   407,
+   861,
+   1321,
+   2204,
+   1939,
+   293
+  ],
+  "hours": [
+   39,
+   37,
+   9,
+   7,
+   61,
+   30,
+   89,
+   238,
+   633,
+   1052,
+   1192,
+   1262,
+   1038,
+   890,
+   1020,
+   1042,
+   716,
+   722,
+   878,
+   564,
+   625,
+   599,
+   462,
+   190
+  ],
+  "weekdays": [
+   935,
+   1697,
+   2138,
+   2233,
+   2749,
+   2536,
+   1107
+  ],
+  "best_month": "octubre",
+  "best_month_n": 2204,
+  "best_hour": 11,
+  "best_hour_n": 1262,
+  "best_weekday": "jueves",
+  "best_weekday_n": 2749,
+  "record_day": {
+   "date": "2026-10-16",
+   "n": 249
+  },
+  "quiet_month": "julio"
+ },
+ "topics": [
+  [
+   "LLMs",
+   908
+  ],
+  [
+   "IA",
+   702
+  ],
+  [
+   "Agentes",
+   451
+  ],
+  [
+   "Seguridad",
+   206
+  ],
+  [
+   "Open source",
+   200
+  ],
+  [
+   "Cursor",
+   171
+  ],
+  [
+   "Cloud",
+   138
+  ],
+  [
+   "Robots",
+   135
+  ],
+  [
+   "JavaScript",
+   84
+  ],
+  [
+   "Mobile",
+   66
+  ]
+ ],
+ "models": [
+  [
+   "Claude",
+   456
+  ],
+  [
+   "Cursor",
+   173
+  ],
+  [
+   "Grok",
+   107
+  ],
+  [
+   "Codex",
+   89
+  ],
+  [
+   "ChatGPT",
+   64
+  ],
+  [
+   "Gemini",
+   59
+  ],
+  [
+   "DeepSeek",
+   15
+  ]
+ ],
+ "phrase_of_year": {
+  "text": "Claude Code",
+  "n": 117
+ },
+ "domains": [
+  [
+   "x.com",
+   440
+  ],
+  [
+   "youtube.com",
+   207
+  ],
+  [
+   "instagram.com",
+   136
+  ],
+  [
+   "youtu.be",
+   93
+  ],
+  [
+   "github.com",
+   82
+  ],
+  [
+   "luma.com",
+   71
+  ],
+  [
+   "linkedin.com",
+   21
+  ],
+  [
+   "pereiratechtalks.org",
+   18
+  ]
+ ],
+ "emoji": [
+  [
+   "😅",
+   194
+  ],
+  [
+   "🤣",
+   179
+  ],
+  [
+   "😂",
+   132
+  ],
+  [
+   "🚀",
+   118
+  ],
+  [
+   "🔥",
+   73
+  ],
+  [
+   "🤔",
+   61
+  ],
+  [
+   "🤖",
+   43
+  ],
+  [
+   "🥲",
+   43
+  ]
+ ],
+ "security": {
+  "alerts": [
+   [
+    "2026-11-01",
+    "Falla crítica en Linux: a actualizar servidores"
+   ],
+   [
+    "2026-11-09",
+    "N-able N-central: 33 fallas críticas sin parche"
+   ],
+   [
+    "2026-11-11",
+    "Node.js: parches de seguridad de noviembre"
+   ],
+   [
+    "2026-11-12",
+    "N-central: zero-day explotado incluso con parche"
+   ],
+   [
+    "2026-11-13",
+    "Check Point: zero-day en firewalls y gateways"
+   ],
+   [
+    "2026-11-16",
+    "Hackeo masivo vía Optimizely en sitios enormes"
+   ],
+   [
+    "2026-11-17",
+    "Java4Shell: falla crítica en Java"
+   ],
+   [
+    "2026-11-18",
+    "Fallas críticas en NGINX"
+   ],
+   [
+    "2026-11-19",
+    "VMware vCenter: falla crítica ya explotada"
+   ],
+   [
+    "2026-11-25",
+    "Drupal “Fail2Install” explotada"
+   ],
+   [
+    "2026-11-26",
+    "Drupal: segunda falla crítica, incluso parchado"
+   ],
+   [
+    "2026-12-08",
+    "NemesIIS: RCE crítica en IIS + ASP.NET (CVSS 9.8)"
+   ]
+  ],
+  "zeryn_alerts": 12
+ },
+ "meetups": {
+  "events": 13,
+  "meetups": 9,
+  "office": 2,
+  "cowork": 2,
+  "talks": 25,
+  "speakers": 19,
+  "virtual": 4,
+  "inperson": 9,
+  "list": [
+   {
+    "date": "2026-02-17",
+    "title": "Desde Vuetify hasta el Edge Computing — Meetup de Apertura 2026",
+    "kind": "meetup",
+    "place": "Universidad Católica de Pereira, Pereira",
+    "url": "https://pereiratechtalks.org/meetups/de-vuetify-a-edge-computing",
+    "recording": null,
+    "talks": [
+     {
+      "title": "Una tarde con Figma que impactó el ecosistema de Vuetify",
+      "speakers": [
+       "Juan José Cardona"
+      ]
+     },
+     {
+      "title": "Sistemas multiagentes para optimizar el consumo energético en dispositivos IoT en el borde",
+      "speakers": [
+       "David Ricardo Rivera Arbeláez"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-03-08",
+    "title": "Mujeres en Tecnología",
+    "kind": "meetup",
+    "place": "Universidad Tecnológica de Pereira, Pereira",
+    "url": "https://pereiratechtalks.org/meetups/mujeres-en-tecnologia-2026",
+    "recording": null,
+    "talks": [
+     {
+      "title": "The Art of Code",
+      "speakers": [
+       "Melissa Escobar Gutiérrez"
+      ]
+     },
+     {
+      "title": "El código invisible de una mujer en tecnología",
+      "speakers": [
+       "Mayra Valentina Velásquez"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-04-11",
+    "title": "OpenClaw Moltys en la UTP",
+    "kind": "meetup",
+    "place": "Universidad Tecnológica de Pereira, Pereira",
+    "url": "https://pereiratechtalks.org/meetups/openclaw-moltys-utp",
+    "recording": null,
+    "talks": [
+     {
+      "title": "OpenClaw desde cero: historia, cómo funciona y casos de uso",
+      "speakers": [
+       "Sergio Alexander Flórez"
+      ]
+     },
+     {
+      "title": "Dentro de OpenClaw: detalles técnicos, prueba en campo y lecciones",
+      "speakers": [
+       "Sebastian Franco Gomez"
+      ]
+     },
+     {
+      "title": "OpenClaw en lo personal: flujos reales del día a día",
+      "speakers": [
+       "Alejandro E. Rendón"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-04-17",
+    "title": "Abril Mobile",
+    "kind": "meetup",
+    "place": "Universidad Tecnológica de Pereira, Pereira",
+    "url": "https://pereiratechtalks.org/meetups/abril-mobile-2026",
+    "recording": "https://www.youtube.com/watch?v=S6W6HDIMcz4",
+    "talks": [
+     {
+      "title": "Descubriendo Kotlin Multiplatform",
+      "speakers": [
+       "Sergio Alexander Flórez"
+      ]
+     },
+     {
+      "title": "Interfaces líquidas — usando GenUI para personalizar tu app Flutter",
+      "speakers": [
+       "Juan Diego Campuzano"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-05-27",
+    "title": "IA como motor de crecimiento",
+    "kind": "meetup",
+    "place": "Universidad Tecnológica de Pereira, Sala Magistral 2, Pereira",
+    "url": "https://pereiratechtalks.org/meetups/ia-como-motor-de-crecimiento",
+    "recording": "https://www.youtube.com/watch?v=IgMkFUMCUVU",
+    "talks": [
+     {
+      "title": "Cómo convertirse en AI Engineer en 2026",
+      "speakers": [
+       "Sebastian Franco Gomez"
+      ]
+     },
+     {
+      "title": "La IA no es una herramienta, es infraestructura",
+      "speakers": [
+       "Henry Bravo"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-06-24",
+    "title": "QA: Pilar del software",
+    "kind": "meetup",
+    "place": "Universidad Tecnológica de Pereira, Bloque 13, Sala Magistral 1, Pereira",
+    "url": "https://pereiratechtalks.org/meetups/qa-pilar-del-software",
+    "recording": "https://www.youtube.com/watch?v=Ubhgp591yKQ",
+    "talks": [
+     {
+      "title": "QA First: lecciones del Open Source",
+      "speakers": [
+       "Juan Alejandro Pérez Bermúdez"
+      ]
+     },
+     {
+      "title": "QA más allá del testing: cómo aportar valor estratégico al negocio",
+      "speakers": [
+       "Laura Daniela Santa"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-09-23",
+    "title": "Meetup de charlas relámpago",
+    "kind": "meetup",
+    "place": "Virtual",
+    "url": "https://pereiratechtalks.org/meetups/september-meetup-2026",
+    "recording": "https://www.youtube.com/watch?v=xfX5spG973A",
+    "talks": [
+     {
+      "title": "MCP para mobile: como Playwright MCP, pero en tu bolsillo",
+      "speakers": [
+       "Camilo Buitrago"
+      ]
+     },
+     {
+      "title": "La ola que viene",
+      "speakers": [
+       "Steven Pineda"
+      ]
+     },
+     {
+      "title": "¿Es correcto que la IA tome decisiones? Reflexiones sobre la culpa y la responsabilidad en los LLMs",
+      "speakers": [
+       "Sebastian Franco Gomez"
+      ]
+     },
+     {
+      "title": "¿Y si mañana se cae Internet? Experimentos para comunicarnos sin infraestructura",
+      "speakers": [
+       "Alejandro E. Rendón"
+      ]
+     },
+     {
+      "title": "Yo pude sin el título, tú puedes con él",
+      "speakers": [
+       "Juan Sebastian Betancur"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-10-14",
+    "title": "Office Hours: El arte de dirigir agentes",
+    "kind": "office",
+    "place": "Virtual",
+    "url": "https://pereiratechtalks.org/meetups/office-hours-directing-agents",
+    "recording": null,
+    "talks": [
+     {
+      "title": "El arte de dirigir agentes",
+      "speakers": [
+       "Sergio Alexander Flórez"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-10-15",
+    "title": "Open Cowork I",
+    "kind": "cowork",
+    "place": "Toco Madera Coffee Lab, Pereira",
+    "url": "https://pereiratechtalks.org/meetups/open-cowork-i",
+    "recording": null,
+    "talks": []
+   },
+   {
+    "date": "2026-10-21",
+    "title": "Meetup de octubre",
+    "kind": "meetup",
+    "place": "Virtual",
+    "url": "https://pereiratechtalks.org/meetups/october-meetup-2026",
+    "recording": null,
+    "talks": [
+     {
+      "title": "Código con impacto: cómo escalamos Django Girls Colombia automatizando lo invisible",
+      "speakers": [
+       "Carolina Gómez Trejos"
+      ]
+     },
+     {
+      "title": "Habilidades, plan B y finanzas: lo que nadie te cuenta en la universidad",
+      "speakers": [
+       "Nicolás Táutiva"
+      ]
+     },
+     {
+      "title": "De la ventana gratis al cobro por mensaje: cómo preparar tus bots e integraciones de WhatsApp para octubre",
+      "speakers": [
+       "Maria Ximena Caldas"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-11-11",
+    "title": "Office Hours: Cuando el código es gratis",
+    "kind": "office",
+    "place": "Virtual",
+    "url": "https://pereiratechtalks.org/meetups/office-hours-when-code-is-free",
+    "recording": null,
+    "talks": [
+     {
+      "title": "Cuando el código es gratis",
+      "speakers": [
+       "Jose Felipe Duarte"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-11-19",
+    "title": "Open Cowork II",
+    "kind": "cowork",
+    "place": "Toco Madera Coffee Lab, Pereira",
+    "url": "https://pereiratechtalks.org/meetups/open-cowork-ii",
+    "recording": null,
+    "talks": []
+   },
+   {
+    "date": "2026-11-25",
+    "title": "Meetup de noviembre",
+    "kind": "meetup",
+    "place": "Universidad Católica de Pereira, Pereira",
+    "url": "https://pereiratechtalks.org/meetups/november-meetup-2026",
+    "recording": null,
+    "talks": [
+     {
+      "title": "Decide diferente",
+      "speakers": [
+       "Catalina Fajardo Mejía"
+      ]
+     },
+     {
+      "title": "Desarrollando rápido y preciso con IA",
+      "speakers": [
+       "Steven Pineda"
+      ]
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "title": "Meetup de diciembre",
+    "kind": "meetup",
+    "place": "Modalidad por confirmar",
+    "url": "https://pereiratechtalks.org/meetups/december-meetup-2026",
+    "recording": null,
+    "talks": []
+   }
+  ]
+ },
+ "library": {
+  "stories": [
+   [
+    "¿Qué es el hombre?",
+    "Isaac Asimov"
+   ],
+   [
+    "La campana armoniosa",
+    "Isaac Asimov"
+   ],
+   [
+    "La respuesta",
+    "Fredric Brown"
+   ],
+   [
+    "El mejor amigo de un muchacho",
+    "Isaac Asimov"
+   ],
+   [
+    "Robbie",
+    "Isaac Asimov"
+   ],
+   [
+    "Razón",
+    "Isaac Asimov"
+   ],
+   [
+    "Un anillo alrededor del sol",
+    "Isaac Asimov"
+   ],
+   [
+    "Inserte la pieza A en el espacio B",
+    "Isaac Asimov"
+   ],
+   [
+    "Primera ley",
+    "Isaac Asimov"
+   ],
+   [
+    "El racista",
+    "Isaac Asimov"
+   ],
+   [
+    "Sueños de robot",
+    "Isaac Asimov"
+   ],
+   [
+    "El hombre bicentenario",
+    "Isaac Asimov"
+   ],
+   [
+    "Amor verdadero",
+    "Isaac Asimov"
+   ],
+   [
+    "Exiliados al infierno",
+    "Isaac Asimov"
+   ],
+   [
+    "Asnos estúpidos",
+    "Isaac Asimov"
+   ],
+   [
+    "Con los brazos cruzados",
+    "Jack Williamson"
+   ],
+   [
+    "Algún día",
+    "Isaac Asimov"
+   ],
+   [
+    "Cómo ocurrió",
+    "Isaac Asimov"
+   ],
+   [
+    "Satisfacción garantizada",
+    "Isaac Asimov"
+   ],
+   [
+    "Todos los males del mundo",
+    "Isaac Asimov"
+   ],
+   [
+    "El bardo inmortal",
+    "Isaac Asimov"
+   ],
+   [
+    "Lenny",
+    "Isaac Asimov"
+   ],
+   [
+    "Sufragio universal",
+    "Isaac Asimov"
+   ],
+   [
+    "El científico loco",
+    "Isaac Asimov"
+   ],
+   [
+    "El crimen definitivo",
+    "Isaac Asimov"
+   ],
+   [
+    "El viajero del tiempo",
+    "Isaac Asimov"
+   ],
+   [
+    "El conflicto evitable",
+    "Isaac Asimov"
+   ],
+   [
+    "La sensación de poder",
+    "Isaac Asimov"
+   ],
+   [
+    "La última pregunta",
+    "Isaac Asimov"
+   ],
+   [
+    "Los nueve mil millones de nombres de Dios",
+    "Arthur C. Clarke"
+   ]
+  ],
+  "most_discussed": [
+   [
+    "El hombre bicentenario",
+    "cuento + película, la actividad más comentada"
+   ],
+   [
+    "Matrix",
+    "ganó la encuesta de película de junio"
+   ],
+   [
+    "Sufragio universal",
+    "democracia y máquinas: debate largo"
+   ]
+  ],
+  "screen": [
+   [
+    "El hombre bicentenario",
+    "película del cuento de Asimov"
+   ],
+   [
+    "Blade Runner",
+    "ganó la encuesta de marzo (8 votos)"
+   ],
+   [
+    "Matrix",
+    "ganó la encuesta de junio (5 votos)"
+   ],
+   [
+    "Love, Death & Robots: Helping Hand",
+    "corto de la temporada 1"
+   ]
+  ],
+  "asimov_mentions": 83,
+  "messages": 1091,
+  "comeback_votes": 19
+ },
+ "zeryn": {
+  "date": "2026-10-31",
+  "messages": 415,
+  "by_group": {
+   "biblioteca": 30,
+   "comunidad": 234,
+   "ia": 151
+  }
+ },
+ "awards": [
+  {
+   "key": "madrugador",
+   "icon": "🌅",
+   "title": "El más madrugador",
+   "desc": "más mensajes entre 4 y 7 a. m.",
+   "value": 13,
+   "unit": "mensajes al amanecer"
+  },
+  {
+   "key": "trasnochador",
+   "icon": "🦉",
+   "title": "El trasnochador oficial",
+   "desc": "más mensajes entre medianoche y 4 a. m.",
+   "value": 18,
+   "unit": "mensajes de madrugada"
+  },
+  {
+   "key": "links",
+   "icon": "🔗",
+   "title": "Rey de los links",
+   "desc": "más enlaces compartidos",
+   "value": 199,
+   "unit": "links"
+  },
+  {
+   "key": "jaja",
+   "icon": "😂",
+   "title": "Premio Jajajá",
+   "desc": "más mensajes con risas",
+   "value": 78,
+   "unit": "risas"
+  },
+  {
+   "key": "preguntas",
+   "icon": "🤔",
+   "title": "El más curioso",
+   "desc": "más preguntas hechas",
+   "value": 96,
+   "unit": "preguntas"
+  },
+  {
+   "key": "lector",
+   "icon": "📖",
+   "title": "Alma de la Biblioteca",
+   "desc": "más mensajes sobre lecturas",
+   "value": 43,
+   "unit": "mensajes lectores"
+  },
+  {
+   "key": "emoji",
+   "icon": "🎨",
+   "title": "Artista del emoji",
+   "desc": "más emojis usados",
+   "value": 170,
+   "unit": "emojis"
+  },
+  {
+   "key": "constancia",
+   "icon": "📅",
+   "title": "Premio Siempre Presente",
+   "desc": "más días distintos escribiendo",
+   "value": 182,
+   "unit": "días activos"
+  },
+  {
+   "key": "alertador",
+   "icon": "🚨",
+   "title": "El alertador del año",
+   "desc": "alertas de seguridad publicadas",
+   "value": 12,
+   "unit": "alertas 🚨"
+  }
+ ]
+}
