@@ -160,12 +160,24 @@ S.push(`<section class="slide">${bg(GEN('frases'))}<p class="kicker reveal">😂
 // 19-20 awards
 const NM = k => { const e = NAMES[k]; if (!e) return null; return typeof e === 'string' ? e : (CFG.AWARD_NAME_STYLE === 'first' ? e.first : e.name); };
 const awardCard = a => { const n = NM(a.key); return `<div class="award"><div class="i">${a.icon}</div><div class="t">${a.title}</div><div class="w ${n?'':'anon'}">${n || 'Alguien del parche 😉'}</div><div class="v">${fmt(a.value)} ${a.unit}</div></div>`; };
-const half = Math.ceil(D.awards.length / 2), AW1 = D.awards.slice(0, half), AW2 = D.awards.slice(half);
-S.push(`<section class="slide awards-slide" data-confetti="1">${bg(GEN('awards'))}<p class="kicker reveal">🏆 Premios del parche · 1/2</p><h2 class="reveal">Los ganadores de 2026</h2>
+const ORIG_AWARDS = 19; // los 19 premios originales siguen en las mismas dos slides
+const BASE = D.awards.slice(0, ORIG_AWARDS), EXTRA = D.awards.slice(ORIG_AWARDS);
+const half = Math.ceil(BASE.length / 2), AW1 = BASE.slice(0, half), AW2 = BASE.slice(half);
+const EXTRA_SLIDES = 2, perExtra = Math.ceil(EXTRA.length / EXTRA_SLIDES);
+const TOTAL_AWARD_SLIDES = 2 + (EXTRA.length ? EXTRA_SLIDES : 0);
+S.push(`<section class="slide awards-slide" data-confetti="1">${bg(GEN('awards'))}<p class="kicker reveal">🏆 Premios del parche · 1/${TOTAL_AWARD_SLIDES}</p><h2 class="reveal">Los ganadores de 2026</h2>
  <div class="awards">${AW1.map(awardCard).join('')}</div></section>`);
-S.push(`<section class="slide awards-slide" data-confetti="1">${bg(GEN('awards'),'dim')}<p class="kicker reveal">🏆 Premios del parche · 2/2</p><h2 class="reveal">Y siguen los premios…</h2>
+S.push(`<section class="slide awards-slide" data-confetti="1">${bg(GEN('awards'),'dim')}<p class="kicker reveal">🏆 Premios del parche · 2/${TOTAL_AWARD_SLIDES}</p><h2 class="reveal">Y siguen los premios…</h2>
  <div class="awards dense">${AW2.map(awardCard).join('')}</div>
  <p class="small reveal">Calculados con los datos del año${CFG.SHOW_AWARD_NAMES ? (CFG.AWARD_NAME_STYLE === 'first' ? '; solo mostramos el primer nombre' : '; mostramos nombre y apellido cuando se conoce') : ''}. Nadie se lleva más de dos premios. Premios con cariño, cero competencia 🧡</p></section>`);
+// premios nuevos (ampliación): mismas tarjetas densas, repartidas en 2 slides
+for (let k = 0; k < EXTRA_SLIDES && EXTRA.length; k++) {
+  const part = EXTRA.slice(k * perExtra, (k + 1) * perExtra);
+  if (!part.length) continue;
+  S.push(`<section class="slide awards-slide more-slide" data-confetti="1">${bg(GEN('awards'),'dim')}<p class="kicker reveal">🏆 Premios del parche · ${3 + k}/${TOTAL_AWARD_SLIDES}</p><h2 class="reveal">${k === 0 ? '¡Y hay más ganadores!' : 'Y todavía hay más…'}</h2>
+ <div class="awards dense more">${part.map(awardCard).join('')}</div>
+ ${k === EXTRA_SLIDES - 1 ? `<p class="small reveal">Más roles del parche: infra, eventos, homelab, oportunidades, reels, juegos indie, noticias, stickers, Biblioteca y podcast. Premios con cariño, cero competencia 🧡</p>` : ''}</section>`);
+}
 // 20 memes + funny moments
 S.push(`<section class="slide">${bg(GEN('memes'))}<p class="kicker reveal">Memes y emoji del año</p><div class="emojis reveal">${D.emoji.slice(0,3).map(e=>`<span>${e[0]}</span>`).join('')}</div>
  <div class="grid reveal"><div class="card"><div class="n">${C(T.laughs)}</div><div class="l">mensajes con risas (jaja, 😂, 🤣)</div></div><div class="card"><div class="n">${C(T.stickers)}</div><div class="l">stickers</div></div></div>

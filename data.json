@@ -918,6 +918,102 @@
    "desc": "alertas de seguridad publicadas",
    "value": 12,
    "unit": "alertas 🚨"
+  },
+  {
+   "key": "infra",
+   "icon": "🛠️",
+   "title": "Experto en infra",
+   "desc": "el que más habló de servidores, contenedores, redes y despliegues, siempre con ojo en la seguridad",
+   "value": 59,
+   "unit": "sitios distintos compartidos (el #1)"
+  },
+  {
+   "key": "meetups_voice",
+   "icon": "📣",
+   "title": "El vocero de los meetups",
+   "desc": "anuncios de meetups, recordatorios y convocatorias",
+   "value": 30,
+   "unit": "mensajes sobre eventos"
+  },
+  {
+   "key": "homelab",
+   "icon": "🏡",
+   "title": "El del homelab",
+   "desc": "Raspberry Pi, Pi-hole, NAS, fotos y música en casa, y redes Meshtastic",
+   "value": 6,
+   "unit": "mensajes de homelab"
+  },
+  {
+   "key": "opportunities",
+   "icon": "💼",
+   "title": "La de las oportunidades",
+   "desc": "becas, vacantes e inscripciones para el parche",
+   "value": 5,
+   "unit": "becas y vacantes compartidas"
+  },
+  {
+   "key": "invites",
+   "icon": "💌",
+   "title": "La de las invitaciones",
+   "desc": "invitaciones a AI Tinkerers y otros eventos de IA",
+   "value": 7,
+   "unit": "invitaciones compartidas"
+  },
+  {
+   "key": "reels",
+   "icon": "📱",
+   "title": "El de los reels",
+   "desc": "reels de Instagram, casi siempre con un 😅",
+   "value": 39,
+   "unit": "links de Instagram"
+  },
+  {
+   "key": "indie",
+   "icon": "🎮",
+   "title": "El gamer indie del Eje",
+   "desc": "eventos y torneos de videojuegos indie hechos en Pereira",
+   "value": 16,
+   "unit": "mensajes de videojuegos"
+  },
+  {
+   "key": "ainews",
+   "icon": "📰",
+   "title": "El noticiero de IA",
+   "desc": "resúmenes semanales de noticias y lanzamientos de modelos",
+   "value": 9,
+   "unit": "resúmenes de noticias"
+  },
+  {
+   "key": "stickers2",
+   "icon": "🥈",
+   "title": "Subcampeón de stickers",
+   "desc": "segundo lugar en stickers enviados",
+   "value": 45,
+   "unit": "stickers"
+  },
+  {
+   "key": "biblioteca_deep",
+   "icon": "💭",
+   "title": "El que deja pensando",
+   "desc": "comentarios largos y reflexivos en la Biblioteca",
+   "value": 28,
+   "unit": "comentarios largos en la Biblioteca"
+  },
+  {
+   "key": "podcaster",
+   "icon": "🎙️",
+   "title": "El podcaster del parche",
+   "desc": "podcast, newsletter y artículos sobre carrera tech",
+   "value": 9,
+   "unit": "aportes de podcast y newsletter"
+  },
+  {
+   "key": "moachos",
+   "icon": "🗣️",
+   "title": "El de los «moachos»",
+   "desc": "su saludo de siempre para abrir preguntas al grupo",
+   "value": 9,
+   "unit": "«moachos»"
   }
  ],
  "library_extra": {

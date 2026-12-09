@@ -149,3 +149,22 @@ body.flat{overflow:visible}body.flat #deck{height:auto;overflow:visible}body.fla
 .awards.dense .award .w{font-size:15.5px;margin-top:1px}
 .awards.dense .award .v{font-size:11px;margin-top:1px}
 .awards.dense + .small{margin-top:10px;font-size:12px}
+
+/* premios nuevos (ampliación): tarjetas más grandes en escritorio */
+@media (min-width:760px){
+  .awards.dense.more{grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+  .awards.dense.more .award{padding:16px 16px;border-radius:18px;column-gap:14px}
+  .awards.dense.more .award .i{font-size:40px}
+  .awards.dense.more .award .t{font-size:15px}
+  .awards.dense.more .award .w{font-size:23px;margin-top:3px}
+  .awards.dense.more .award .v{font-size:13px;margin-top:3px}
+}
+@media (min-width:1000px){.slide.awards-slide.more-slide>*{max-width:960px}}
+@media (max-width:759px){
+  .awards.dense.more{gap:12px;margin-top:22px}
+  .awards.dense.more .award{padding:16px 12px;min-height:132px;border-radius:18px;column-gap:10px}
+  .awards.dense.more .award .i{font-size:34px}
+  .awards.dense.more .award .t{font-size:14px}
+  .awards.dense.more .award .w{font-size:19px;margin-top:3px}
+  .awards.dense.more .award .v{font-size:12.5px;margin-top:3px}
+}

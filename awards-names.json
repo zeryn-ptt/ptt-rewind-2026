@@ -74,5 +74,53 @@
  "alertador": {
   "name": "Zeryn 🤖",
   "first": "Zeryn"
+ },
+ "infra": {
+  "name": "Hector",
+  "first": "Hector"
+ },
+ "meetups_voice": {
+  "name": "Sebastián Franco Gómez",
+  "first": "Sebastián"
+ },
+ "homelab": {
+  "name": "Luis",
+  "first": "Luis"
+ },
+ "opportunities": {
+  "name": "Melissa Escobar",
+  "first": "Melissa"
+ },
+ "invites": {
+  "name": "Ana Milena",
+  "first": "Ana"
+ },
+ "reels": {
+  "name": "Mauricio Valencia",
+  "first": "Mauricio"
+ },
+ "indie": {
+  "name": "Samer",
+  "first": "Samer"
+ },
+ "ainews": {
+  "name": "Santiago Bernal",
+  "first": "Santiago"
+ },
+ "stickers2": {
+  "name": "Samuel",
+  "first": "Samuel"
+ },
+ "biblioteca_deep": {
+  "name": "Steven Pineda",
+  "first": "Steven"
+ },
+ "podcaster": {
+  "name": "Jorge Olarte",
+  "first": "Jorge"
+ },
+ "moachos": {
+  "name": "Camilo Buitrago",
+  "first": "Camilo"
  }
 }
